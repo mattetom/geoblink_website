@@ -21,7 +21,7 @@ Every top-level `.html` is a standalone page with a duplicated header/footer —
 Pages currently in the set:
 - `index.html` — home (hero, features, tracking, download, FAQ, etc.)
 - `privacy.html`, `terms.html`, `data-handling.html` — legal / trust pages
-- `geocam-vs-{ifttt,home-assistant,alexa,blink-schedules}-blink.html` — SEO comparison pages
+- `geocam-vs-{ifttt,home-assistant,alexa,blink-schedules}-blink.html`, `how-to-arm-blink-cameras-automatically.html`, `blink-schedules-vs-geofencing.html`: **redirect stubs only** (since 12/2026). The articles moved to `https://matteotomasini.com/blog/<same-slug>/` in 06/2026 (more authority there); the old copies stayed live with a cross-domain canonical and went stale (wrong IFTTT claims). GitHub Pages has no server redirects, so each stub is an immediate meta refresh + canonical + `location.replace`. Do not put content back in them: edit the articles in the `site` repo (`content/blog/`). Navbar and footer link straight to the blog URLs, and the stubs are not in `sitemap.xml`.
 - `sitemap.xml`, `robots.txt` — search engine surfaces
 
 When you add a new page:

@@ -12,7 +12,7 @@
     </script>
     <meta http-equiv="x-ua-compatible" content="ie=edge" />
     <title>Your Blink Data – GeoCam</title>
-    <meta name="description" content="GeoCam never stores your Blink credentials or location on our servers. All Blink API calls go directly from your device to Blink." />
+    <meta name="description" content="Your Blink password and GPS coordinates never reach GeoCam servers. See what stays on your phone, what goes to Blink and what we store." />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <link rel="canonical" href="https://geocam.matteotomasini.com/data-handling.html" />
     <link rel="shortcut icon" type="image/x-icon" href="assets/img/favicon.png"/>
@@ -74,7 +74,7 @@
           <div class="col-lg-7 text-center">
             <div class="section-title">
               <h1 class="mb-20 wow fadeInUp" data-wow-delay=".2s">Your Blink Data Stays Yours</h1>
-              <p class="wow fadeInUp" data-wow-delay=".4s">GeoCam is built on a simple principle: your Blink credentials, your camera commands, and your location never touch our servers. Everything happens directly between your device and Blink.</p>
+              <p class="wow fadeInUp" data-wow-delay=".4s">Your Blink password and your GPS coordinates never reach our servers, and camera commands go straight from your phone to Blink. This page also lists the few things we do store, and why.</p>
             </div>
           </div>
         </div>
@@ -89,14 +89,14 @@
           <div class="col-lg-6 order-0 order-lg-0">
             <div class="tracking-content">
               <div class="section-title mb-30">
-                <h2 class="mb-20 wow fadeInUp" data-wow-delay=".2s">Credentials stored only on your device</h2>
-                <p class="wow fadeInUp" data-wow-delay=".4s">Your Blink username and password are stored exclusively in your phone's secure local storage. They are never transmitted to GeoCam servers — not during login, not during use, not ever.</p>
+                <h2 class="mb-20 wow fadeInUp" data-wow-delay=".2s">Your Blink password is never stored</h2>
+                <p class="wow fadeInUp" data-wow-delay=".4s">You sign in with your Blink account and the password goes straight to Blink. GeoCam does not save it on your phone and never sends it to our servers. Only the session that Blink opens after the sign-in stays on your phone. We do receive the email address of your Blink account: it is how GeoCam knows which phones belong to the same home.</p>
               </div>
             </div>
           </div>
           <div class="col-lg-6 order-1 order-lg-1">
             <div class="tracking-image text-center wow fadeInUp" data-wow-delay=".3s">
-              <img src="assets/img/data-handling/credentials.svg" alt="Blink credentials stored only on your device — never sent to GeoCam servers" loading="lazy" style="max-width:420px; width:100%;">
+              <img src="assets/img/data-handling/credentials.svg" alt="The Blink password is never stored and never sent to GeoCam servers" loading="lazy" style="max-width:420px; width:100%;">
             </div>
           </div>
         </div>
@@ -117,7 +117,7 @@
             <div class="tracking-content">
               <div class="section-title mb-30">
                 <h2 class="mb-20 wow fadeInUp" data-wow-delay=".2s">Direct device-to-Blink communication</h2>
-                <p class="wow fadeInUp" data-wow-delay=".4s">When GeoCam arms or disarms your cameras, the request goes directly from your phone to Blink's servers. GeoCam servers act as no intermediary — there is no proxy, no relay, no middleman. The connection is identical to what the official Blink app makes.</p>
+                <p class="wow fadeInUp" data-wow-delay=".4s">When GeoCam arms or disarms your cameras, the request goes directly from your phone to Blink's servers. There is no proxy and no relay in between. For schedules, our server only sends your phone a notification at the right time: it is still your phone that talks to Blink.</p>
               </div>
             </div>
           </div>
@@ -133,20 +133,42 @@
           <div class="col-lg-6 order-0 order-lg-0">
             <div class="tracking-content">
               <div class="section-title mb-30">
-                <h2 class="mb-20 wow fadeInUp" data-wow-delay=".2s">Location processed on-device only</h2>
-                <p class="wow fadeInUp" data-wow-delay=".4s">Your GPS coordinates are used locally on your phone to detect when you enter or leave your home zone. Your precise location is never uploaded to GeoCam servers.</p>
+                <h2 class="mb-20 wow fadeInUp" data-wow-delay=".2s">Your coordinates stay on your phone</h2>
+                <p class="wow fadeInUp" data-wow-delay=".4s">Your phone uses its location to detect when you enter or leave your home zone. The coordinates and the zone itself stay on the phone. GeoCam only shares whether the phone is home or away, so the phones in your family can decide together when to arm and disarm, and schedules know if someone is home.</p>
               </div>
             </div>
           </div>
           <div class="col-lg-6 order-1 order-lg-1">
             <div class="tracking-image text-center wow fadeInUp" data-wow-delay=".3s">
-              <img src="assets/img/data-handling/location.svg" alt="GPS location processed on-device — never uploaded to GeoCam servers" loading="lazy" style="max-width:420px; width:100%;">
+              <img src="assets/img/data-handling/location.svg" alt="GPS coordinates stay on the phone, only home or away is shared" loading="lazy" style="max-width:420px; width:100%;">
             </div>
           </div>
         </div>
       </div>
     </section>
     <!-- ========================= location-section end ========================= -->
+
+    <!-- ========================= stored-data-section start ========================= -->
+    <section class="pt-130 pb-80" style="background:#f8f9ff;">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-lg-7">
+            <div class="section-title mb-30">
+              <h2 class="mb-20 wow fadeInUp" data-wow-delay=".2s">What our server stores</h2>
+              <p class="wow fadeInUp" data-wow-delay=".3s">GeoCam keeps this data on Google Firebase, only to make the app work:</p>
+            </div>
+            <ul class="wow fadeInUp" data-wow-delay=".4s" style="list-style:disc; padding-left:20px; color:#5E678C; line-height:1.8;">
+              <li><strong>Your Blink account email</strong>, to link the phones of the same home and your Pro subscription.</li>
+              <li><strong>Your phones</strong>: name, device identifier and notification token.</li>
+              <li><strong>Home or away</strong> for each phone and Blink system, with the time of the last change. Each new status replaces the previous one, and our technical logs are deleted after 30 days.</li>
+              <li><strong>Your routines and schedules</strong>, so every phone in the family has the same ones and they start on time. If one fails, we also store the error.</li>
+            </ul>
+            <p class="mt-20 wow fadeInUp" data-wow-delay=".5s">We do not sell this data and we do not show ads. You can ask us to delete it at any time by writing to <a href="mailto:geocam@matteotomasini.com">geocam@matteotomasini.com</a>.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- ========================= stored-data-section end ========================= -->
 
     <!-- ========================= tech-details-section start ========================= -->
     <section class="pb-130" style="background:#f8f9ff;">
@@ -157,7 +179,7 @@
               <h2 class="mb-20 wow fadeInUp" data-wow-delay=".2s">Technical details</h2>
             </div>
             <p class="wow fadeInUp" data-wow-delay=".3s">GeoCam authenticates with Blink using OAuth2 with PKCE — an industry-standard flow where the authentication token is generated and stored entirely on your device. There is no server-side Blink session maintained by GeoCam.</p>
-            <p class="mt-20 wow fadeInUp" data-wow-delay=".4s">GeoCam does use Firebase for two limited purposes: <strong>Crashlytics</strong> collects anonymized crash reports to help us fix bugs, and <strong>Analytics</strong> collects anonymized usage data (e.g. app opens, feature usage). Neither service has access to your Blink credentials, camera commands, or precise location.</p>
+            <p class="mt-20 wow fadeInUp" data-wow-delay=".4s">We also use two Firebase services to improve the app: <strong>Crashlytics</strong> collects crash and error reports, and <strong>Analytics</strong> collects usage data (e.g. app opens, feature usage). In Analytics you are identified by a one-way hash of your email, never by the email itself. Neither service receives your Blink password or your coordinates.</p>
             <p class="mt-20 wow fadeInUp" data-wow-delay=".5s">For the full picture of what data we collect and how, see our <a href="privacy.html">Privacy Policy</a>.</p>
           </div>
         </div>

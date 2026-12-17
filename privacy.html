@@ -69,7 +69,8 @@
 
     <main class="container pt-130 pb-50 privacy-main">
       <h1>Privacy Policy</h1>
-      <p>Last updated: February 28, 2026</p>
+      <p>Last updated: December 17, 2026</p>
+      <p><strong>What changed in this version:</strong> We now describe in more detail the data stored on Our servers: the home or away status of each phone, the device name, the notification token and Your routines.</p>
       <p>This Privacy Policy describes Our policies and procedures on the collection, use and disclosure of Your information when You use the Service and tells You about Your privacy rights and how the law protects You.</p>
       <p>We use Your Personal data to provide and improve the Service. By using the Service, You agree to the collection and use of information in accordance with this Privacy Policy.</p>
 
@@ -97,18 +98,24 @@
       <h4>Personal Data</h4>
       <p>While using Our Service, We may ask You to provide Us with certain personally identifiable information that can be used to contact or identify You. Personally identifiable information may include, but is not limited to:</p>
       <ul>
-        <li><p>Email address</p></li>
+        <li><p>Email address of Your Blink account</p></li>
+        <li><p>Name and identifier of Your Device</p></li>
+        <li><p>Home or away status of Your Device</p></li>
         <li><p>Usage Data</p></li>
       </ul>
       <h4>Usage Data</h4>
       <p>Usage Data is collected automatically when using the Service.</p>
       <p>Usage Data may include information such as Your Device's Internet Protocol address (e.g. IP address), unique device identifiers, the type of mobile device You use, Your mobile operating system, and other diagnostic data.</p>
-      <p>We may also collect anonymous analytics events related to Your use of the Application, such as feature usage patterns, subscription status, and error diagnostics. Your email address is never sent to analytics services in plain text; only a one-way cryptographic hash is used for analytics identification.</p>
+      <p>We may also collect analytics events related to Your use of the Application, such as feature usage patterns, subscription status, and error diagnostics. Your email address is never sent to analytics services in plain text; only a one-way cryptographic hash is used for analytics identification.</p>
       <h4>Device Information</h4>
-      <p>When You use the Application, We may collect device information including Your device model, brand, operating system version, and a unique device identifier (Android ID on Android devices, Identifier for Vendor on iOS devices). This information is used to identify Your device within the Service and to provide multi-device features such as Family Geofencing.</p>
+      <p>When You use the Application, We may collect device information including Your device model, brand, operating system version, and a unique device identifier (Android ID on Android devices, Identifier for Vendor on iOS devices). We also store the name of Your device and the token used to send it notifications. This information is used to identify Your device within the Service and to provide multi-device features such as Family Geofencing.</p>
       <h4>Location Data</h4>
       <p>With Your prior permission, the Application collects Your precise location to provide geofencing functionality. The Application requires background location access so that geofence events (entering or leaving Your designated area) can be detected even when the Application is not in the foreground.</p>
-      <p><strong>Your location data is stored exclusively on Your device and is never transmitted to Our servers or any third-party service.</strong> Location coordinates are used only locally by Your device's native geofencing APIs (iOS Core Location and Android Geofencing) to trigger enter/exit events. You can enable or disable location access at any time through Your Device settings.</p>
+      <p><strong>Your location coordinates and Your home area are stored on Your device and are not transmitted to Our servers.</strong> Location coordinates are used locally by Your device's native geofencing APIs (iOS Core Location and Android Geofencing) to trigger enter/exit events. You can enable or disable location access at any time through Your Device settings.</p>
+      <h4>Home or Away Status</h4>
+      <p>When Your Device enters or leaves Your home area, the Application may send Our servers the resulting status (home or away) for the related Blink system, together with the time and Your device identifier. The status does not contain coordinates or an address. It is used to decide when to arm and disarm if more than one phone is connected to the same Blink account, and to let scheduled routines know whether someone is home. It can be seen by the other devices signed in with the same Blink account.</p>
+      <h4>Routines and Schedules</h4>
+      <p>The routines and schedules You create (for example their name, days, times, Blink systems and cameras involved) are stored on Our servers, so that they are available on all the devices signed in with the same Blink account and can start at the right time. If a scheduled action fails, We also store the related error.</p>
       <h4>Subscription and Purchase Data</h4>
       <p>If You subscribe to GeoCam Pro, purchase-related information (such as subscription status, entitlement details, and expiration dates) is processed through RevenueCat, Our subscription management provider. We do not store Your payment card details.</p>
       <h3>Use of Your Personal Data</h3>
@@ -124,13 +131,14 @@
       <h3>Third-Party Service Providers</h3>
       <p>We use the following third-party services to operate and improve Our Application:</p>
       <ul>
-        <li><p><strong>Google Firebase</strong> (Google LLC) — We use Firebase Analytics to collect anonymous usage statistics and feature adoption metrics; Firebase Crashlytics to collect crash reports and error diagnostics (which may include device information and error stack traces); Firebase Cloud Firestore to store device registration and group membership data; and Firebase Cloud Functions to execute backend logic such as subscription validation and device registration. Firebase services may transfer data to servers located in the United States. For more information, see <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase Privacy Policy</a>.</p></li>
+        <li><p><strong>Google Firebase</strong> (Google LLC) — We use Firebase Analytics to collect usage statistics and feature adoption metrics; Firebase Crashlytics to collect crash reports and error diagnostics (which may include device information and error stack traces); Firebase Cloud Firestore to store device registration, group membership, home or away status, routines and schedules; Firebase Cloud Functions to execute backend logic such as subscription validation, device registration and scheduled routines; and Firebase Cloud Messaging to send notifications to Your device. Firebase services may transfer data to servers located in the United States. For more information, see <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase Privacy Policy</a>.</p></li>
         <li><p><strong>RevenueCat</strong> (RevenueCat, Inc.) — We use RevenueCat to manage in-app subscriptions and validate purchase entitlements. RevenueCat receives a unique app user identifier and subscription status. For more information, see <a href="https://www.revenuecat.com/privacy/" target="_blank" rel="noopener">RevenueCat Privacy Policy</a>.</p></li>
-        <li><p><strong>Blink API</strong> (Immedia Semiconductor / Amazon) — The Application connects to the Blink Home Monitor API using Your Blink account credentials to arm and disarm Your camera systems. Your Blink credentials are transmitted directly to Blink's servers and are not stored on Our servers.</p></li>
-        <li><p><strong>Google Maps</strong> (Google LLC) — We use Google Maps to display a map for selecting Your geofence location. Google may collect standard map usage data as described in <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>. Your geofence coordinates are not sent to Google; they are stored only on Your device.</p></li>
+        <li><p><strong>Blink API</strong> (Immedia Semiconductor / Amazon) — The Application connects to the Blink Home Monitor API using Your Blink account credentials to arm and disarm Your camera systems. Your Blink password is transmitted directly to Blink's servers and is not stored by the Application or on Our servers. The session opened by Blink after the sign-in is stored only on Your device.</p></li>
+        <li><p><strong>Google Maps</strong> (Google LLC) — We use Google Maps to display a map for selecting Your geofence location. Google may collect standard map usage data as described in <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>. The home area You choose is saved only on Your device, but to draw the map Google receives a request for the area You are viewing.</p></li>
       </ul>
       <h3>Retention of Your Personal Data</h3>
       <p>The Company will retain Your Personal Data only for as long as is necessary for the purposes set out in this Privacy Policy. We will retain and use Your Personal Data to the extent necessary to comply with our legal obligations (for example, if we are required to retain your data to comply with applicable laws), resolve disputes, and enforce our legal agreements and policies.</p>
+      <p>For each device and Blink system We keep only the latest home or away status: each new status replaces the previous one. The technical logs of Our servers, which may contain the status and the device identifier, are deleted after 30 days. Device, group and routine data are kept until You remove them in the Application or ask Us to delete them.</p>
       <p>The Company will also retain Usage Data for internal analysis purposes. Usage Data is generally retained for a shorter period of time, except when this data is used to strengthen the security or to improve the functionality of Our Service, or We are legally obligated to retain this data for longer time periods.</p>
       <h3>Transfer of Your Personal Data</h3>
       <p>Your information, including Personal Data, is processed at the Company's operating offices and in any other places where the parties involved in the processing are located. Some of Our third-party Service Providers (such as Google Firebase and RevenueCat) operate servers in the United States. This means that Your information may be transferred to — and maintained on — computers located outside of Your state, province, country or other governmental jurisdiction where the data protection laws may differ from those of Your jurisdiction.</p>
@@ -138,7 +146,7 @@
       <p>The Company will take all steps reasonably necessary to ensure that Your data is treated securely and in accordance with this Privacy Policy and no transfer of Your Personal Data will take place to an organization or a country unless there are adequate controls in place including the security of Your data and other personal information.</p>
       <h3>Delete Your Personal Data</h3>
       <p>You have the right to delete or request that We assist in deleting the Personal Data that We have collected about You.</p>
-      <p>You may contact Us to request access to, correct, or delete any personal information that We have collected. Upon request, We will delete Your device registration data, group membership, and any associated records from Our systems.</p>
+      <p>You may contact Us to request access to, correct, or delete any personal information that We have collected. Upon request, We will delete Your device registration data, home or away status, group membership, routines, and any associated records from Our systems.</p>
       <p>Please note, however, that We may need to retain certain information when we have a legal obligation or lawful basis to do so.</p>
       <h3>Disclosure of Your Personal Data</h3>
       <h4>Business Transactions</h4>

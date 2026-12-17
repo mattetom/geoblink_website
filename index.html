@@ -35,7 +35,7 @@
     {"@context":"https://schema.org","@type":"SoftwareApplication","name":"GeoCam","applicationCategory":"UtilitiesApplication","operatingSystem":"Android, iOS","description":"Blink geofencing app. Arm when you leave, disarm when you return.","url":"https://geocam.matteotomasini.com/","screenshot":"https://geocam.matteotomasini.com/assets/img/hero/hero-img.png","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR","priceValidUntil":"2026-12-31","description":"Free automatic arm and disarm on one phone. GeoCam Pro adds family presence, schedules and routines for €3.99/month per household (unlimited family members) or €39.99/year with a 7-day free trial"}}
     </script>
     <script type="application/ld+json">
-    {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is GeoCam?","acceptedAnswer":{"@type":"Answer","text":"GeoCam is a geofencing app for Blink home security cameras. It automatically arms your Blink cameras when you leave home and disarms them when you return, using your phone's location."}},{"@type":"Question","name":"How does GeoCam work with Blink cameras?","acceptedAnswer":{"@type":"Answer","text":"You draw a zone around your home on a map inside the app. When your phone leaves that zone, GeoCam tells Blink to arm all cameras. When you re-enter the zone, it disarms them. Setup takes about two minutes."}},{"@type":"Question","name":"Does GeoCam work on iPhone and Android?","acceptedAnswer":{"@type":"Answer","text":"Yes. GeoCam is available on both the Apple App Store (iOS 15+) and Google Play Store. The experience is the same on both platforms."}},{"@type":"Question","name":"Can multiple family members use GeoCam?","acceptedAnswer":{"@type":"Answer","text":"Yes. With the GeoCam Pro plan, you can add family members so your Blink cameras only arm when everyone has left home. This prevents false arms when one person is still inside."}},{"@type":"Question","name":"How much does GeoCam cost?","acceptedAnswer":{"@type":"Answer","text":"Automatic arm and disarm on one phone is free, with no subscription. GeoCam Pro adds family presence, schedules and routines for €3.99 per month or €39.99 per year, and the annual plan includes a 7-day free trial."}},{"@type":"Question","name":"Do I need a separate subscription for each phone in my family?","acceptedAnswer":{"@type":"Answer","text":"No. One Pro subscription covers every phone signed in with the same Blink account — your whole family is included for €3.99 per month, flat. There is no per-user or per-device fee."}},{"@type":"Question","name":"Is GeoCam safe and private?","acceptedAnswer":{"@type":"Answer","text":"Yes. GeoCam only uses your location to detect home-zone transitions. Your GPS coordinates are processed on-device and are never stored on our servers. Blink credentials are handled through secure OAuth authentication."}}]}
+    {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is GeoCam?","acceptedAnswer":{"@type":"Answer","text":"GeoCam is a geofencing app for Blink home security cameras. It automatically arms your Blink cameras when you leave home and disarms them when you return, using your phone's location."}},{"@type":"Question","name":"How does GeoCam work with Blink cameras?","acceptedAnswer":{"@type":"Answer","text":"You draw a zone around your home on a map inside the app. When your phone leaves that zone, GeoCam tells Blink to arm all cameras. When you re-enter the zone, it disarms them. Setup takes about two minutes."}},{"@type":"Question","name":"Does GeoCam work on iPhone and Android?","acceptedAnswer":{"@type":"Answer","text":"Yes. GeoCam is available on both the Apple App Store (iOS 15+) and Google Play Store. The experience is the same on both platforms."}},{"@type":"Question","name":"Can multiple family members use GeoCam?","acceptedAnswer":{"@type":"Answer","text":"Yes. With the GeoCam Pro plan, you can add family members so your Blink cameras only arm when everyone has left home. This prevents false arms when one person is still inside."}},{"@type":"Question","name":"How much does GeoCam cost?","acceptedAnswer":{"@type":"Answer","text":"Automatic arm and disarm on one phone is free, with no subscription. GeoCam Pro adds family presence, schedules and routines for €3.99 per month or €39.99 per year, and the annual plan includes a 7-day free trial."}},{"@type":"Question","name":"Do I need a separate subscription for each phone in my family?","acceptedAnswer":{"@type":"Answer","text":"No. One Pro subscription covers every phone signed in with the same Blink account — your whole family is included for €3.99 per month, flat. There is no per-user or per-device fee."}},{"@type":"Question","name":"Is GeoCam safe and private?","acceptedAnswer":{"@type":"Answer","text":"Yes. Your GPS coordinates and your Blink password never reach our servers. GeoCam only shares whether your phone is home or away, together with your account email and device name, so that family mode and schedules can work."}}]}
     </script>
 
     <!-- ========================= CSS here ========================= -->
@@ -298,8 +298,8 @@
 <section class="pt-130 pb-80" style="background:#f8f9ff;">
   <div class="container">
     <div class="section-title text-center mb-50">
-      <h2 class="mb-20 wow fadeInUp" data-wow-delay=".2s">Your Blink data never leaves your device</h2>
-      <p class="wow fadeInUp" data-wow-delay=".4s">GeoCam talks directly to Blink — no proxy, no middleman, no data on our servers.</p>
+      <h2 class="mb-20 wow fadeInUp" data-wow-delay=".2s">Your Blink password and location stay private</h2>
+      <p class="wow fadeInUp" data-wow-delay=".4s">GeoCam talks directly to Blink, with no proxy in between. Our server only keeps what the app needs to work.</p>
     </div>
     <div class="row justify-content-center">
       <div class="col-lg-4 col-md-6 mb-30">
@@ -308,8 +308,8 @@
             <i class="lni lni-lock"></i>
           </div>
           <div class="content">
-            <h3>Credentials on-device only</h3>
-            <p>Your Blink username and password are stored locally on your phone and never transmitted to GeoCam servers.</p>
+            <h3>Password never stored</h3>
+            <p>Your Blink password goes straight to Blink when you sign in. GeoCam does not save it and never sends it to our servers.</p>
           </div>
         </div>
       </div>
@@ -320,7 +320,7 @@
           </div>
           <div class="content">
             <h3>Direct to Blink</h3>
-            <p>All API calls go straight from your phone to Blink's servers. GeoCam acts as no relay or intermediary.</p>
+            <p>Every arm and disarm command goes straight from your phone to Blink's servers, with no relay in between.</p>
           </div>
         </div>
       </div>
@@ -330,8 +330,8 @@
             <i class="lni lni-map-marker"></i>
           </div>
           <div class="content">
-            <h3>Location stays local</h3>
-            <p>Your GPS coordinates are processed on-device to detect geofence transitions. Your location is never uploaded.</p>
+            <h3>Coordinates stay on your phone</h3>
+            <p>Your home zone never leaves your phone. GeoCam only shares whether you are home or away, so your family's phones can work together.</p>
           </div>
         </div>
       </div>
@@ -487,7 +487,7 @@
 									<h3 style="margin:0; font-size:18px;">Is GeoCam safe and private?</h3>
 								</div>
 								<div id="faq6" class="collapse" data-parent="#faqAccordion">
-									<div class="card-body">Yes. GeoCam only uses your location to detect home-zone transitions. Your GPS coordinates are processed on-device and are never stored on our servers. Blink credentials are handled through secure OAuth authentication.</div>
+									<div class="card-body">Yes. Your GPS coordinates and your Blink password never reach our servers. GeoCam only shares whether your phone is home or away, together with your account email and device name, so that family mode and schedules can work.</div>
 								</div>
 							</div>
 						</div>
